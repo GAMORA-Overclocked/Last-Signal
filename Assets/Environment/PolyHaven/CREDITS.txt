@@ -1,0 +1,6 @@
+Models in this folder are from Poly Haven (https://polyhaven.com), released under CC0 (public domain).
+No attribution is required; credited here with thanks.
+
+rock_07, rock_09, boulder_01, namaqualand_boulder_04, dead_tree_trunk_02, root_cluster_01,
+fern_02, pachira_aquatica_01, calathea_orbifolia_01, lambis_shell, old_military_crate,
+metal_jerrycan, portable_generator, Barrel_01, Lantern_01, modular_wooden_pier
